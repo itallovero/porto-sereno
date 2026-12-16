@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>body{margin:0;background:#333}canvas{display:block}</style></head>
+<body><script type="module">
+// Inspeção visual das armas: 4 modelos × 3 vistas (de cima, lateral, frente) com eixos (X vermelho, Y verde, Z azul)
+import * as THREE from 'three';
+import { loadGLTF } from '/src/core/assets.ts';
+const W = 1500, H = 900;
+const r = new THREE.WebGLRenderer({ antialias: true }); r.setSize(W, H); document.body.append(r.domElement);
+r.setScissorTest(true);
+const names = ['pistol', 'rifle', 'sniper', 'stungun'];
+const scenes = [];
+for (const n of names) {
+  const g = await loadGLTF(`weapons/${n}.glb`);
+  const s = new THREE.Scene(); s.background = new THREE.Color(0x555a60);
+  s.add(new THREE.HemisphereLight(0xffffff, 0x444444, 2.5));
+  const m = g.scene; s.add(m); m.updateMatrixWorld(true);
+  const bb = new THREE.Box3().setFromObject(m); const size = bb.getSize(new THREE.Vector3()); const c = bb.getCenter(new THREE.Vector3());
+  m.position.sub(c); const L = Math.max(size.x, size.y, size.z); m.scale.setScalar(1 / L); m.position.multiplyScalar(1 / L);
+  s.add(new THREE.AxesHelper(0.7));
+  scenes.push({ s, size: size.toArray().map(v => +v.toFixed(3)) });
+}
+const views = [[0, 3, 0.001], [3, 0, 0], [0, 0, 3]]; // cima (olhando -Y), lateral (+X), frente (+Z)
+const cw = W / 3, ch = H / 4;
+for (let i = 0; i < 4; i++) for (let v = 0; v < 3; v++) {
+  const cam = new THREE.OrthographicCamera(-0.7 * cw / ch, 0.7 * cw / ch, 0.7, -0.7, 0.01, 20);
+  cam.position.set(...views[v]); cam.lookAt(0, 0, 0);
+  r.setViewport(v * cw, H - (i + 1) * ch, cw, ch); r.setScissor(v * cw, H - (i + 1) * ch, cw, ch);
+  r.render(scenes[i].s, cam);
+}
+window.__ready = scenes.map((s, i) => names[i] + ' ' + s.size.join('x'));
+</script></body></html>

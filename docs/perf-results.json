@@ -1,0 +1,230 @@
+{
+  "when": "2026-12-16T21:07:04.856Z",
+  "resolution": "1920x1080",
+  "secsPerView": 8,
+  "vsync": false,
+  "notes": "Chromium (Playwright) com --disable-gpu-vsync/--disable-frame-rate-limit (sem teto); números reais desta máquina, não estimativas.",
+  "presets": {
+    "low": {
+      "views": [
+        {
+          "view": "Centro (rua, dia)",
+          "fpsMedio": 238.7,
+          "msMedio": 4.19,
+          "msP95": 5.8,
+          "msP99": 7.1,
+          "quadros": 1911,
+          "quadrosAcima25ms": 0,
+          "drawCalls": 332,
+          "triangulos": 2325529,
+          "resolucaoInterna": "0.70",
+          "heapJS_MB": 368
+        },
+        {
+          "view": "Avenida da orla (tarde)",
+          "fpsMedio": 239.6,
+          "msMedio": 4.17,
+          "msP95": 7.2,
+          "msP99": 14.6,
+          "quadros": 1920,
+          "quadrosAcima25ms": 7,
+          "drawCalls": 278,
+          "triangulos": 2792588,
+          "resolucaoInterna": "0.70",
+          "heapJS_MB": 368
+        },
+        {
+          "view": "Centro à noite (luzes)",
+          "fpsMedio": 342.1,
+          "msMedio": 2.92,
+          "msP95": 3.9,
+          "msP99": 4.8,
+          "quadros": 2738,
+          "quadrosAcima25ms": 0,
+          "drawCalls": 194,
+          "triangulos": 1754228,
+          "resolucaoInterna": "0.70",
+          "heapJS_MB": 368
+        }
+      ],
+      "erros": []
+    },
+    "medium": {
+      "views": [
+        {
+          "view": "Centro (rua, dia)",
+          "fpsMedio": 149.9,
+          "msMedio": 6.67,
+          "msP95": 8.1,
+          "msP99": 9.2,
+          "quadros": 1201,
+          "quadrosAcima25ms": 0,
+          "drawCalls": 585,
+          "triangulos": 4897761,
+          "resolucaoInterna": "0.85",
+          "heapJS_MB": 415
+        },
+        {
+          "view": "Avenida da orla (tarde)",
+          "fpsMedio": 139.4,
+          "msMedio": 7.17,
+          "msP95": 11.4,
+          "msP99": 15.4,
+          "quadros": 1117,
+          "quadrosAcima25ms": 0,
+          "drawCalls": 583,
+          "triangulos": 6357577,
+          "resolucaoInterna": "0.85",
+          "heapJS_MB": 415
+        },
+        {
+          "view": "Centro à noite (luzes)",
+          "fpsMedio": 176.7,
+          "msMedio": 5.66,
+          "msP95": 8.6,
+          "msP99": 13,
+          "quadros": 1415,
+          "quadrosAcima25ms": 0,
+          "drawCalls": 438,
+          "triangulos": 4855444,
+          "resolucaoInterna": "0.85",
+          "heapJS_MB": 415
+        }
+      ],
+      "erros": []
+    },
+    "high": {
+      "views": [
+        {
+          "view": "Centro (rua, dia)",
+          "fpsMedio": 59,
+          "msMedio": 16.94,
+          "msP95": 31.5,
+          "msP99": 46.2,
+          "quadros": 473,
+          "quadrosAcima25ms": 130,
+          "drawCalls": 1404,
+          "triangulos": 17610753,
+          "resolucaoInterna": "1.00",
+          "heapJS_MB": 497
+        },
+        {
+          "view": "Avenida da orla (tarde)",
+          "fpsMedio": 61,
+          "msMedio": 16.39,
+          "msP95": 29.7,
+          "msP99": 32,
+          "quadros": 489,
+          "quadrosAcima25ms": 137,
+          "drawCalls": 1284,
+          "triangulos": 16700045,
+          "resolucaoInterna": "1.00",
+          "heapJS_MB": 497
+        },
+        {
+          "view": "Centro à noite (luzes)",
+          "fpsMedio": 71.5,
+          "msMedio": 13.99,
+          "msP95": 31.7,
+          "msP99": 43.9,
+          "quadros": 573,
+          "quadrosAcima25ms": 97,
+          "drawCalls": 1143,
+          "triangulos": 16525793,
+          "resolucaoInterna": "0.97",
+          "heapJS_MB": 497
+        }
+      ],
+      "erros": []
+    },
+    "ultra": {
+      "views": [
+        {
+          "view": "Centro (rua, dia)",
+          "fpsMedio": 50.5,
+          "msMedio": 19.8,
+          "msP95": 33.7,
+          "msP99": 34.5,
+          "quadros": 406,
+          "quadrosAcima25ms": 127,
+          "drawCalls": 1919,
+          "triangulos": 24466002,
+          "resolucaoInterna": "1.00",
+          "heapJS_MB": 670
+        },
+        {
+          "view": "Avenida da orla (tarde)",
+          "fpsMedio": 52.7,
+          "msMedio": 18.96,
+          "msP95": 46.1,
+          "msP99": 49.1,
+          "quadros": 423,
+          "quadrosAcima25ms": 128,
+          "drawCalls": 1655,
+          "triangulos": 25501726,
+          "resolucaoInterna": "1.00",
+          "heapJS_MB": 670
+        },
+        {
+          "view": "Centro à noite (luzes)",
+          "fpsMedio": 58.4,
+          "msMedio": 17.13,
+          "msP95": 32.4,
+          "msP99": 33.7,
+          "quadros": 468,
+          "quadrosAcima25ms": 132,
+          "drawCalls": 1660,
+          "triangulos": 26124880,
+          "resolucaoInterna": "1.00",
+          "heapJS_MB": 670
+        }
+      ],
+      "erros": []
+    },
+    "cinematic": {
+      "views": [
+        {
+          "view": "Centro (rua, dia)",
+          "fpsMedio": 29.9,
+          "msMedio": 33.43,
+          "msP95": 46.7,
+          "msP99": 56.2,
+          "quadros": 240,
+          "quadrosAcima25ms": 179,
+          "drawCalls": 3715,
+          "triangulos": 50039084,
+          "resolucaoInterna": "1.35",
+          "heapJS_MB": 756
+        },
+        {
+          "view": "Avenida da orla (tarde)",
+          "fpsMedio": 31.2,
+          "msMedio": 32.07,
+          "msP95": 42.8,
+          "msP99": 44.9,
+          "quadros": 250,
+          "quadrosAcima25ms": 181,
+          "drawCalls": 3135,
+          "triangulos": 49332023,
+          "resolucaoInterna": "1.35",
+          "heapJS_MB": 756
+        },
+        {
+          "view": "Centro à noite (luzes)",
+          "fpsMedio": 35.6,
+          "msMedio": 28.08,
+          "msP95": 51.2,
+          "msP99": 52,
+          "quadros": 286,
+          "quadrosAcima25ms": 169,
+          "drawCalls": 2874,
+          "triangulos": 46826540,
+          "resolucaoInterna": "1.35",
+          "heapJS_MB": 756
+        }
+      ],
+      "erros": []
+    }
+  },
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

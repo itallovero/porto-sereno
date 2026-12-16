@@ -1,0 +1,110 @@
+{
+  "when": "2026-12-16T20:50:13.785Z",
+  "preset": "high",
+  "resolution": "1920x1080",
+  "shots": [
+    {
+      "n": 1,
+      "file": "docs/screenshots/01-andando-terceira-pessoa.png",
+      "desc": "Rafa caminhando na calçada do Centro, câmera em terceira pessoa",
+      "fps": 49.5,
+      "drawCalls": 3269,
+      "hora": 9.6,
+      "info": null
+    },
+    {
+      "n": 2,
+      "file": "docs/screenshots/02-primeira-pessoa.png",
+      "desc": "Câmera em primeira pessoa (tecla V) com a pistola na mira",
+      "fps": 47.2,
+      "drawCalls": 3673,
+      "hora": 16.1,
+      "info": {
+        "primeiraPessoa": true
+      }
+    },
+    {
+      "n": 3,
+      "file": "docs/screenshots/03-dirigindo.png",
+      "desc": "Dirigindo um esportivo pela avenida (câmera de perseguição)",
+      "fps": 44,
+      "drawCalls": 3781,
+      "hora": 17.7,
+      "info": {
+        "kmh": 84
+      }
+    },
+    {
+      "n": 4,
+      "file": "docs/screenshots/04-centro-dia.png",
+      "desc": "Centro de Porto Sereno de dia (vista aérea baixa)",
+      "fps": 60,
+      "drawCalls": 1454,
+      "hora": 11.1,
+      "info": null
+    },
+    {
+      "n": 5,
+      "file": "docs/screenshots/05-centro-noite.png",
+      "desc": "Centro à noite: postes, fachadas acesas, faróis",
+      "fps": 47,
+      "drawCalls": 3737,
+      "hora": 21.6,
+      "info": null
+    },
+    {
+      "n": 6,
+      "file": "docs/screenshots/06-pedestres-transito.png",
+      "desc": "Cruzamento com pedestres e trânsito (fim de tarde)",
+      "fps": 60,
+      "drawCalls": 1631,
+      "hora": 16.9,
+      "info": {
+        "pedestres": 32,
+        "carros": 23
+      }
+    },
+    {
+      "n": 7,
+      "file": "docs/screenshots/07-policia.png",
+      "desc": "Procurado (3 estrelas): viaturas com sirene cercando o carro do jogador",
+      "fps": 32.5,
+      "drawCalls": 5397,
+      "hora": 19.6,
+      "info": {
+        "estrelas": 4,
+        "viaturas": 4
+      }
+    },
+    {
+      "n": 8,
+      "file": "docs/screenshots/08-combate.png",
+      "desc": "Tiroteio com fuzil contra membros dos Corvos",
+      "fps": 47.1,
+      "drawCalls": 3404,
+      "hora": 15.1,
+      "info": {
+        "inimigos": 3
+      }
+    },
+    {
+      "n": 9,
+      "file": "docs/screenshots/09-interior.png",
+      "desc": "Interior acessível: apartamento do Rafa à noite",
+      "fps": 60,
+      "drawCalls": 1645,
+      "hora": 21.1,
+      "info": null
+    },
+    {
+      "n": 10,
+      "file": "docs/screenshots/10-chuva.png",
+      "desc": "Tempestade ao entardecer: chuva, asfalto molhado e reflexos",
+      "fps": 47.5,
+      "drawCalls": 3504,
+      "hora": 18.5,
+      "info": null
+    }
+  ],
+  "errors": []
+}

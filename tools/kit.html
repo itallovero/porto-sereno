@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden}#l{position:fixed;inset:0;pointer-events:none;font:11px sans-serif;color:#fff}</style></head><body><div id="l"></div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+const q = new URLSearchParams(location.search);
+const r = new THREE.WebGLRenderer({antialias:true}); r.setSize(innerWidth, innerHeight); document.body.appendChild(r.domElement);
+r.toneMapping = THREE.ACESFilmicToneMapping;
+const s = new THREE.Scene(); s.background = new THREE.Color(0x8a96a3);
+s.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+const dl = new THREE.DirectionalLight(0xffffff, 2); dl.position.set(3,6,8); s.add(dl);
+const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
+const g = await L.loadAsync('/public/assets/world/megakit.glb');
+const re = new RegExp(q.get('re')||'.');
+const items = g.scene.children.filter(c => re.test(c.name));
+const cols = Math.ceil(Math.sqrt(items.length*1.6)); const sp = +(q.get('sp')||6);
+const cam = new THREE.PerspectiveCamera(30, innerWidth/innerHeight, 0.1, 2000);
+const rows = Math.ceil(items.length/cols);
+cam.position.set((cols-1)*sp/2, rows*sp*0.9, rows*sp*1.1 + 10); cam.lookAt((cols-1)*sp/2, 0, (rows-1)*sp/2);
+s.add(new THREE.GridHelper(400, 200, 0x333333, 0x555555));
+items.forEach((o,i) => { o.position.set((i%cols)*sp, 0, Math.floor(i/cols)*sp); s.add(o); });
+r.render(s, cam);
+const lab = document.getElementById('l');
+items.forEach((o,i) => { const v = new THREE.Vector3((i%cols)*sp, -0.3, Math.floor(i/cols)*sp+1.5).project(cam); const d = document.createElement('div'); d.textContent = o.name; d.style.cssText = `position:absolute;left:${(v.x+1)/2*innerWidth-30}px;top:${(1-v.y)/2*innerHeight}px;text-shadow:0 0 3px #000`; lab.appendChild(d); });
+window.__ready = {n: items.length, names: items.map(o=>o.name)};
+</script></body></html>

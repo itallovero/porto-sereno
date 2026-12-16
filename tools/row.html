@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden}</style></head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+const q = new URLSearchParams(location.search);
+const r = new THREE.WebGLRenderer({antialias:true}); r.setSize(innerWidth, innerHeight); document.body.appendChild(r.domElement);
+r.toneMapping = THREE.ACESFilmicToneMapping;
+const s = new THREE.Scene(); s.background = new THREE.Color(0x8a96a3);
+s.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+const dl = new THREE.DirectionalLight(0xffffff, 2); dl.position.set(3,6,5); s.add(dl);
+const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
+const files = q.get('f').split(','); let x = 0; const mark = q.get('mark');
+for (const f of files) {
+  const g = await L.loadAsync(f); const o = g.scene;
+  if (mark) o.traverse(n => { if (/wheel_F/.test(n.name)) n.traverse(m => { if (m.isMesh) m.material = new THREE.MeshBasicMaterial({color: /L/.test(n.name)?0xff0000:0x00ff00}); }); });
+  const b = new THREE.Box3().setFromObject(o); const w = b.max.x - b.min.x;
+  o.position.x = x - b.min.x; x += w + 0.6; s.add(o);
+}
+const cam = new THREE.PerspectiveCamera(30, innerWidth/innerHeight, 0.1, 500);
+const yaw = +(q.get('yaw')||30)*Math.PI/180; const D = Math.max(8, x*1.2);
+cam.position.set(x/2 + Math.sin(yaw)*D, D*0.35, Math.cos(yaw)*D); cam.lookAt(x/2, 0.6, 0);
+r.render(s, cam); window.__ready = {width: x};
+</script></body></html>

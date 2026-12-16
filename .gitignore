@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# originais com licenças próprias: não publicar
+assets 3D game/
+tools/out/
+*.log
+*.zip

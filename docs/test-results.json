@@ -1,0 +1,254 @@
+{
+  "when": "2026-12-16T16:49:21.315Z",
+  "url": "http://localhost:5173/",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "durationS": 208,
+  "pass": 20,
+  "fail": 0,
+  "results": [
+    {
+      "name": "Inicialização: carrega e mostra o menu principal",
+      "status": "PASS",
+      "ms": 19897,
+      "evidence": {
+        "loadMs": 19867,
+        "botoes": [
+          "Novo jogo",
+          "Configurações",
+          "Controles",
+          "Créditos"
+        ]
+      }
+    },
+    {
+      "name": "Novo jogo pelo menu (clique real) inicia a introdução",
+      "status": "PASS",
+      "ms": 10293,
+      "evidence": {
+        "mission": "m1",
+        "money": 250,
+        "sub": "Tio Bento (telefone): Rafa? É o Bento. Soube que você desembarcou. Seis anos, moleque..."
+      }
+    },
+    {
+      "name": "Assets: nenhum arquivo com erro de rede",
+      "status": "PASS",
+      "ms": 26,
+      "evidence": {
+        "recursosCarregados": 41
+      }
+    },
+    {
+      "name": "Movimento: andar (W), correr (Shift) e pular (Espaço)",
+      "status": "PASS",
+      "ms": 4631,
+      "evidence": {
+        "andou_m": 5.33,
+        "correu_m": 9.48,
+        "alturaPulo_m": 0.98
+      }
+    },
+    {
+      "name": "Câmera: segue o jogador, mouse gira a câmera, sem atravessar parede",
+      "status": "PASS",
+      "ms": 1888,
+      "evidence": {
+        "distCamera": 4.69,
+        "giroYaw": -1.63,
+        "encostadoParede": {
+          "clear": true,
+          "dist": 1.8723503221879878
+        }
+      }
+    },
+    {
+      "name": "Colisões: jogador não atravessa prédio",
+      "status": "PASS",
+      "ms": 2839,
+      "evidence": {
+        "zFinal": 224.43,
+        "fachada_z": 225
+      }
+    },
+    {
+      "name": "Veículo: entrar (F), dirigir (W/A/S) e sair (F)",
+      "status": "PASS",
+      "ms": 12808,
+      "evidence": {
+        "entrou": true,
+        "velocidade3s_kmh": 52,
+        "giro_rad": 0.37,
+        "aposFreio_kmh": -11,
+        "saiu": true
+      }
+    },
+    {
+      "name": "NPCs: pedestres vivos e caminhando",
+      "status": "PASS",
+      "ms": 3035,
+      "evidence": {
+        "pedestres": 32,
+        "emMovimento": 31
+      }
+    },
+    {
+      "name": "Trânsito: carros de IA circulando e respeitando semáforo",
+      "status": "PASS",
+      "ms": 4069,
+      "evidence": {
+        "carros": 24,
+        "andaram": 17,
+        "parados": 8
+      }
+    },
+    {
+      "name": "Combate: mirar, atirar, acertar e recarregar",
+      "status": "PASS",
+      "ms": 9273,
+      "evidence": {
+        "mirando": true,
+        "pente": "9→5→9",
+        "vidaAlvo": 66,
+        "alvoMorto": false
+      }
+    },
+    {
+      "name": "Polícia: estrelas, viaturas perseguem e o nível cai ao despistar",
+      "status": "PASS",
+      "ms": 65115,
+      "evidence": {
+        "lvl": 2,
+        "carros": 2,
+        "distMin": 9.6,
+        "stars": 2,
+        "nivelDepois": 0
+      }
+    },
+    {
+      "name": "Missão 1 completa (roteiro real, com teleporte de deslocamento)",
+      "status": "PASS",
+      "ms": 22121,
+      "evidence": {
+        "done": [
+          "m1"
+        ],
+        "ganho": 500
+      }
+    },
+    {
+      "name": "Minimapa: desenhado, com zona e ícones",
+      "status": "PASS",
+      "ms": 13,
+      "evidence": {
+        "pixels": 45244,
+        "zona": "Porto Velho"
+      }
+    },
+    {
+      "name": "Salvar e carregar (localStorage + continuar)",
+      "status": "PASS",
+      "ms": 10601,
+      "evidence": {
+        "money": 4321,
+        "done": [
+          "m1"
+        ],
+        "weapons": [
+          "pistol"
+        ]
+      }
+    },
+    {
+      "name": "Configurações: 5 presets aplicados sem erro (FPS medido em cada)",
+      "status": "PASS",
+      "ms": 24752,
+      "evidence": {
+        "low": {
+          "fps": 60,
+          "drawCalls": 106,
+          "tris": 1269547,
+          "erros": 0
+        },
+        "medium": {
+          "fps": 59.4,
+          "drawCalls": 328,
+          "tris": 6447335,
+          "erros": 0
+        },
+        "high": {
+          "fps": 60,
+          "drawCalls": 845,
+          "tris": 13330067,
+          "erros": 0
+        },
+        "ultra": {
+          "fps": 60,
+          "drawCalls": 985,
+          "tris": 15059461,
+          "erros": 0
+        },
+        "cinematic": {
+          "fps": 1.2,
+          "drawCalls": 1772,
+          "tris": 25766443,
+          "erros": 0
+        }
+      }
+    },
+    {
+      "name": "Pausa (Esc) e retomada",
+      "status": "PASS",
+      "ms": 1730,
+      "evidence": {
+        "pausado": "pause",
+        "tempoParado": true,
+        "retomou": "play"
+      }
+    },
+    {
+      "name": "Mapa (M) e inventário (Tab)",
+      "status": "PASS",
+      "ms": 2195,
+      "evidence": {
+        "mapa": "map",
+        "inventario": "inventory",
+        "itens": 2
+      }
+    },
+    {
+      "name": "Morte e reinício (respawn)",
+      "status": "PASS",
+      "ms": 10678,
+      "evidence": {
+        "morto": true,
+        "depois": {
+          "vida": 100,
+          "modo": "play"
+        }
+      }
+    },
+    {
+      "name": "Tela cheia (F11 / Fullscreen API)",
+      "status": "PASS",
+      "ms": 954,
+      "evidence": {
+        "telaCheia": true
+      }
+    },
+    {
+      "name": "Console sem erros críticos",
+      "status": "PASS",
+      "ms": 0,
+      "evidence": {
+        "erros": 0,
+        "avisos": [
+          "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+          "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+          "THREE.WebGLProgram: Program Info Log: (68,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed",
+          "THREE.WebGLProgram: Program Info Log: (198,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(198,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(419,1): warning X4000: use of potentially uninitialized variable (f_ApplyFXAA)"
+        ]
+      }
+    }
+  ],
+  "failedRequests": []
+}

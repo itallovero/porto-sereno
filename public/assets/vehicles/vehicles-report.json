@@ -1,0 +1,1041 @@
+{
+  "t_compact": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.553,
+          0.243,
+          -1.043
+        ],
+        "r": 0.243
+      },
+      "RR": {
+        "c": [
+          -0.58,
+          0.243,
+          -1.042
+        ],
+        "r": 0.243
+      },
+      "FR": {
+        "c": [
+          -0.579,
+          0.243,
+          1.041
+        ],
+        "r": 0.243
+      },
+      "FL": {
+        "c": [
+          0.554,
+          0.243,
+          1.04
+        ],
+        "r": 0.243
+      }
+    },
+    "tris_in": 7257,
+    "tris_out": 7257,
+    "size": [
+      2.654,
+      3.067,
+      1.315
+    ],
+    "materials": [
+      "Body",
+      "Glass",
+      "Optics",
+      "Wheel"
+    ]
+  },
+  "t_coupe": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.677,
+          0.3,
+          -1.198
+        ],
+        "r": 0.3
+      },
+      "FR": {
+        "c": [
+          -0.649,
+          0.3,
+          1.215
+        ],
+        "r": 0.3
+      },
+      "RR": {
+        "c": [
+          -0.649,
+          0.3,
+          -1.198
+        ],
+        "r": 0.3
+      },
+      "FL": {
+        "c": [
+          0.677,
+          0.3,
+          1.215
+        ],
+        "r": 0.3
+      }
+    },
+    "tris_in": 6022,
+    "tris_out": 6022,
+    "size": [
+      4.203,
+      2.503,
+      1.278
+    ],
+    "materials": [
+      "Body_0",
+      "Glass_0",
+      "Optics_0",
+      "Wheel_0"
+    ]
+  },
+  "t_hatch": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.691,
+          0.3,
+          -1.189
+        ],
+        "r": 0.3
+      },
+      "FR": {
+        "c": [
+          -0.674,
+          0.3,
+          1.224
+        ],
+        "r": 0.3
+      },
+      "RR": {
+        "c": [
+          -0.69,
+          0.3,
+          -1.179
+        ],
+        "r": 0.3
+      },
+      "FL": {
+        "c": [
+          0.708,
+          0.3,
+          1.215
+        ],
+        "r": 0.3
+      }
+    },
+    "tris_in": 6808,
+    "tris_out": 6808,
+    "size": [
+      3.11,
+      3.697,
+      1.352
+    ],
+    "materials": [
+      "Body_1",
+      "Glass_1",
+      "Optics_1",
+      "Wheek"
+    ]
+  },
+  "t_offroad": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.746,
+          0.358,
+          -1.12
+        ],
+        "r": 0.358
+      },
+      "FR": {
+        "c": [
+          -0.713,
+          0.358,
+          1.208
+        ],
+        "r": 0.358
+      },
+      "RR": {
+        "c": [
+          -0.724,
+          0.358,
+          -1.113
+        ],
+        "r": 0.358
+      },
+      "FL": {
+        "c": [
+          0.757,
+          0.358,
+          1.201
+        ],
+        "r": 0.358
+      }
+    },
+    "tris_in": 6502,
+    "tris_out": 6502,
+    "size": [
+      3.968,
+      2.707,
+      1.57
+    ],
+    "materials": [
+      "Body_3",
+      "Glass_3",
+      "Optics_3",
+      "Wheel_2"
+    ]
+  },
+  "t_pickup": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.73,
+          0.376,
+          -1.478
+        ],
+        "r": 0.376
+      },
+      "FR": {
+        "c": [
+          -0.73,
+          0.376,
+          1.715
+        ],
+        "r": 0.376
+      },
+      "RR": {
+        "c": [
+          -0.728,
+          0.376,
+          -1.479
+        ],
+        "r": 0.376
+      },
+      "FL": {
+        "c": [
+          0.728,
+          0.376,
+          1.716
+        ],
+        "r": 0.376
+      }
+    },
+    "tris_in": 6917,
+    "tris_out": 6917,
+    "size": [
+      2.068,
+      5.18,
+      1.698
+    ],
+    "materials": [
+      "Body_4",
+      "Glass_4",
+      "Optics_4",
+      "Wheel_3"
+    ]
+  },
+  "t_suv": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.726,
+          0.376,
+          -1.278
+        ],
+        "r": 0.376
+      },
+      "FR": {
+        "c": [
+          -0.733,
+          0.376,
+          1.452
+        ],
+        "r": 0.376
+      },
+      "RR": {
+        "c": [
+          -0.733,
+          0.376,
+          -1.278
+        ],
+        "r": 0.376
+      },
+      "FL": {
+        "c": [
+          0.725,
+          0.376,
+          1.452
+        ],
+        "r": 0.376
+      }
+    },
+    "tris_in": 7950,
+    "tris_out": 7950,
+    "size": [
+      4.651,
+      2.844,
+      1.733
+    ],
+    "materials": [
+      "Body_7",
+      "Glass_7",
+      "Optics_7",
+      "Wheel_6"
+    ]
+  },
+  "t_sedan": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.697,
+          0.304,
+          -1.294
+        ],
+        "r": 0.304
+      },
+      "FR": {
+        "c": [
+          -0.697,
+          0.304,
+          1.327
+        ],
+        "r": 0.304
+      },
+      "RR": {
+        "c": [
+          -0.695,
+          0.304,
+          -1.295
+        ],
+        "r": 0.304
+      },
+      "FL": {
+        "c": [
+          0.699,
+          0.306,
+          1.314
+        ],
+        "r": 0.304
+      }
+    },
+    "tris_in": 7122,
+    "tris_out": 7122,
+    "size": [
+      1.942,
+      4.359,
+      1.342
+    ],
+    "materials": [
+      "Body_5",
+      "Glass_5",
+      "Optics_5",
+      "Wheel_4"
+    ]
+  },
+  "t_sport": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.685,
+          0.319,
+          -1.276
+        ],
+        "r": 0.317
+      },
+      "FR": {
+        "c": [
+          -0.692,
+          0.3,
+          1.173
+        ],
+        "r": 0.3
+      },
+      "RR": {
+        "c": [
+          -0.669,
+          0.319,
+          -1.279
+        ],
+        "r": 0.317
+      },
+      "FL": {
+        "c": [
+          0.696,
+          0.3,
+          1.176
+        ],
+        "r": 0.3
+      }
+    },
+    "tris_in": 6268,
+    "tris_out": 6268,
+    "size": [
+      3.284,
+      3.793,
+      1.04
+    ],
+    "materials": [
+      "Body_6",
+      "Wheel_5",
+      "Glass_6",
+      "Optics_6"
+    ]
+  },
+  "t_wagon": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.7,
+          0.304,
+          -1.246
+        ],
+        "r": 0.304
+      },
+      "FR": {
+        "c": [
+          -0.7,
+          0.304,
+          1.387
+        ],
+        "r": 0.304
+      },
+      "RR": {
+        "c": [
+          -0.699,
+          0.304,
+          -1.247
+        ],
+        "r": 0.304
+      },
+      "FL": {
+        "c": [
+          0.699,
+          0.304,
+          1.387
+        ],
+        "r": 0.304
+      }
+    },
+    "tris_in": 6982,
+    "tris_out": 6982,
+    "size": [
+      3.435,
+      4.086,
+      1.38
+    ],
+    "materials": [
+      "Body_8",
+      "Glass_8",
+      "Optics_8",
+      "Wheel_7"
+    ]
+  },
+  "t_minivan": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.704,
+          0.318,
+          -1.34
+        ],
+        "r": 0.318
+      },
+      "FR": {
+        "c": [
+          -0.716,
+          0.318,
+          1.493
+        ],
+        "r": 0.318
+      },
+      "RR": {
+        "c": [
+          -0.701,
+          0.318,
+          -1.347
+        ],
+        "r": 0.318
+      },
+      "FL": {
+        "c": [
+          0.689,
+          0.318,
+          1.5
+        ],
+        "r": 0.318
+      }
+    },
+    "tris_in": 7450,
+    "tris_out": 7450,
+    "size": [
+      4.619,
+      2.806,
+      1.763
+    ],
+    "materials": [
+      "Body_2",
+      "Glass_2",
+      "Optics_2",
+      "Wheel_1"
+    ]
+  },
+  "h_xbow": {
+    "wheels": {
+      "FL": {
+        "c": [
+          0.869,
+          0.322,
+          1.351
+        ],
+        "r": 0.322
+      },
+      "FR": {
+        "c": [
+          -0.881,
+          0.322,
+          1.343
+        ],
+        "r": 0.322
+      },
+      "RL": {
+        "c": [
+          0.846,
+          0.355,
+          -1.478
+        ],
+        "r": 0.355
+      },
+      "RR": {
+        "c": [
+          -0.833,
+          0.355,
+          -1.485
+        ],
+        "r": 0.355
+      }
+    },
+    "tris_in": 41408,
+    "tris_out": 41408,
+    "size": [
+      2.038,
+      4.6,
+      1.161
+    ],
+    "materials": [
+      "taillight_alphaadd_layer70_cull_nozwrite",
+      "numberplate_alpha",
+      "grill_alpha_layer92_nozwrite",
+      "plastic_dull_opaque",
+      "carbon_opaque",
+      "chassis_opaque",
+      "misc_opaque",
+      "badging_alpha",
+      "paint_shader_opaque",
+      "glass_taillight_tint_alpha_shatter_cull_nozwrite_layer65",
+      "taillight_type_a_opaque",
+      "taillight_alphaadd_layer70_cull_nozwrite.001",
+      "badging_alpha.001",
+      "interior_opaque",
+      "headlight_type_a_opaque",
+      "headlight_type_a_alphaadd_nozwrite_twosided_layer70",
+      "glass_headlight_tint_alpha_shatter_cull_nozwrite_layer65",
+      "glass_window_black_opaque_twosided_shatter",
+      "glass_window_tint_alpha_shatter_cull_nozwrite_layer65",
+      "exhaust_opaque",
+      "brake_rotor_opaque",
+      "wheel_rim_tint"
+    ]
+  },
+  "h_ix": {
+    "wheels": {
+      "FL": {
+        "c": [
+          0.869,
+          0.387,
+          1.55
+        ],
+        "r": 0.374
+      },
+      "FR": {
+        "c": [
+          -0.788,
+          0.387,
+          1.583
+        ],
+        "r": 0.374
+      },
+      "RL": {
+        "c": [
+          0.81,
+          0.387,
+          -1.441
+        ],
+        "r": 0.374
+      },
+      "RR": {
+        "c": [
+          -0.847,
+          0.387,
+          -1.409
+        ],
+        "r": 0.374
+      }
+    },
+    "tris_in": 260567,
+    "tris_out": 62512,
+    "size": [
+      2.233,
+      4.95,
+      1.682
+    ],
+    "materials": [
+      "Wheel0011Mtl",
+      "Opttrans0011Mtl",
+      "Optglass0011Mtl",
+      "Sal1Mtl",
+      "St1Mtl",
+      "Steersymb1Mtl",
+      "Trunkwind0011Mtl",
+      "Turntrzns0011Mtl",
+      "Vnehka0061Mtl",
+      "Wind1Mtl",
+      "Dno1Mtl",
+      "Fr20011Mtl",
+      "Fr20041Mtl",
+      "Fr20031Mtl",
+      "Fr30021Mtl",
+      "Fr31Mtl",
+      "Fr20071Mtl",
+      "Fr21Mtl",
+      "Fr3on1Mtl",
+      "Kapot11Mtl",
+      "Kapot20011Mtl",
+      "Kapot20021Mtl",
+      "Pol0031Mtl",
+      "Kapot21Mtl",
+      "Rpbsw0031Mtl",
+      "Rl31Mtl",
+      "Rpbsw0041Mtl",
+      "Seat0051Mtl",
+      "Symb0011Mtl",
+      "Steersymb0011Mtl",
+      "Symb1Mtl",
+      "Vnehka0041Mtl",
+      "Vnehka0091Mtl",
+      "Vnehka0081Mtl",
+      "Vnehka0101Mtl",
+      "Vnehka1Mtl",
+      "Wheel1Mtl"
+    ]
+  },
+  "h_c63": {
+    "wheels": {
+      "RL": {
+        "c": [
+          0.76,
+          0.329,
+          -1.275
+        ],
+        "r": 0.305
+      },
+      "RR": {
+        "c": [
+          -0.752,
+          0.33,
+          -1.281
+        ],
+        "r": 0.305
+      },
+      "FR": {
+        "c": [
+          -0.9,
+          0.35,
+          1.404
+        ],
+        "r": 0.299
+      },
+      "FL": {
+        "c": [
+          0.891,
+          0.35,
+          1.411
+        ],
+        "r": 0.299
+      }
+    },
+    "tris_in": 189566,
+    "tris_out": 61874,
+    "size": [
+      1.944,
+      4.75,
+      1.32
+    ],
+    "materials": [
+      "hj2G-MercedesBenz_LBC63AMG_2014Paint_Geo_lodASG1",
+      "MercedesBenz_LBC63AMG_2014_Wheels",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014_Wheel1A_3D_3DW_461",
+      "BODYcolor",
+      "BODYColor_2",
+      "rimMI_ChangeA_Rim_20000906",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014CalliperBadgeA_Mate",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014CalliperGloss_Mater",
+      "Calipoer_Color",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014BadgeB_Material1",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Base_Material1",
+      "MercedesBenz_LBC63AMG_2014Grille5_Geo_lodA",
+      "MercedesBenz_LBC63AMG_2014ManufacturerPlate_Geo_lodA",
+      "Livery",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Coloured_Material1",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Window_Material1",
+      "D_glass",
+      "red_glass",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Grille3A_Material1",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Carbon1_Material1",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Grille1A_Material1",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014LightA_Material1",
+      "Light_Glass",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014InteriorA_Material1",
+      "Int_Color",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014EngineA_Material1",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Grille2A_Material1",
+      "C65BMercedesBenz_C63AMGCoupeBlackSeries_2014Grille4A_Material1"
+    ]
+  },
+  "h_raptor": {
+    "wheels": {
+      "FL": {
+        "c": [
+          0.913,
+          0.436,
+          2.014
+        ],
+        "r": 0.427
+      },
+      "FR": {
+        "c": [
+          -0.954,
+          0.436,
+          1.995
+        ],
+        "r": 0.427
+      },
+      "RR": {
+        "c": [
+          -0.917,
+          0.436,
+          -1.69
+        ],
+        "r": 0.427
+      },
+      "RL": {
+        "c": [
+          0.951,
+          0.436,
+          -1.671
+        ],
+        "r": 0.427
+      }
+    },
+    "tris_in": 379844,
+    "tris_out": 69996,
+    "size": [
+      2.417,
+      5.9,
+      2.194
+    ],
+    "materials": [
+      "RaptorINT_cloth",
+      "Int_T",
+      "Leather_Int",
+      "costuras",
+      "Metal_Int",
+      "RaptorPaaint",
+      "INT_Plastic",
+      "Cabin_C",
+      "Caarbon",
+      "RaptorMETAL_ENG",
+      "RaptorENG_Plastic",
+      "Logo",
+      "Exhaust",
+      "RaptorENG_T",
+      "Logo_D",
+      "Light_glass",
+      "RaptorGrille_F",
+      "RaptorMAT",
+      "Raptorgrid_B",
+      "Suspension",
+      "Window",
+      "Raptorgrid_a",
+      "Dashb",
+      "mirror",
+      "Light",
+      "Raptordummy_material_3_024",
+      "Raptorcaalb",
+      "tire"
+    ]
+  },
+  "h_diablo": {
+    "wheels": {
+      "FL": {
+        "c": [
+          0.808,
+          0.317,
+          1.237
+        ],
+        "r": 0.291
+      },
+      "FR": {
+        "c": [
+          -0.811,
+          0.317,
+          1.235
+        ],
+        "r": 0.291
+      },
+      "RL": {
+        "c": [
+          0.838,
+          0.331,
+          -1.425
+        ],
+        "r": 0.307
+      },
+      "RR": {
+        "c": [
+          -0.834,
+          0.331,
+          -1.425
+        ],
+        "r": 0.307
+      }
+    },
+    "tris_in": 234031,
+    "tris_out": 59997,
+    "size": [
+      2.132,
+      4.47,
+      1.117
+    ],
+    "materials": [
+      "GTLamborghini_DiabloGT_2000BadgeA_Material1",
+      "GTLamborghini_DiabloGT_2000Base_Material1",
+      "GTLamborghini_DiabloGT_2000Carbon1_Material1",
+      "GTLamborghini_DiabloGT_2000Carbon2_Material1",
+      "GTLamborghini_DiabloGT_2000Coloured_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleAlpha1A_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleAlpha4A_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleAlpha6A_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleNoAlpha2A_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleNoAlpha3A_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleNoAlpha5A_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleNoAlpha7A_Material1",
+      "GTLamborghini_DiabloGT_2000GrilleNoAlpha8A_Material1",
+      "GTLamborghini_DiabloGT_2000InteriorA_Material1",
+      "GTLamborghini_DiabloGT_2000LightA_Material1",
+      "GTLamborghini_DiabloGT_2000ManufacturerPlateA_Material1",
+      "GTLamborghini_DiabloGT_2000Paint_Material1",
+      "GTLamborghini_DiabloGT_2000Window_Material1",
+      "Light_glass",
+      "Red_glass",
+      "Orange_Glass",
+      "GTLamborghini_DiabloGT_2000_Wheel1A_3D_3DWheel1A_Material1"
+    ]
+  },
+  "p_charger": {
+    "wheels": {
+      "FL": {
+        "c": [
+          0.825,
+          0.364,
+          1.516
+        ],
+        "r": 0.336
+      },
+      "RL": {
+        "c": [
+          0.859,
+          0.354,
+          -1.437
+        ],
+        "r": 0.336
+      },
+      "FR": {
+        "c": [
+          -0.855,
+          0.365,
+          1.497
+        ],
+        "r": 0.336
+      },
+      "RR": {
+        "c": [
+          -0.821,
+          0.356,
+          -1.455
+        ],
+        "r": 0.336
+      }
+    },
+    "tris_in": 210488,
+    "tris_out": 54996,
+    "size": [
+      2.06,
+      5.1,
+      1.695
+    ],
+    "materials": [
+      "INTEXT_Chrome",
+      "Material.001",
+      "Plastic_int",
+      "red1_int",
+      "frame",
+      "CAR_PAINT",
+      "SKIN_01",
+      "EXT_Chrome",
+      "EXT_Plastic",
+      "INT_Plastic",
+      "INT_carpet_black_dif",
+      "EXT_Redeye",
+      "black_30_percent_alpha",
+      "Glass",
+      "red_80_percent_alpha",
+      "material",
+      "light1",
+      "emergrx",
+      "EXT_grillepl1",
+      "Material.004",
+      "dod_chargersrthellcat_15_doortags_diff_int_alpha",
+      "key_hole_002_ext",
+      "INT_Chrome",
+      "INT_plastic_leather_wht_diff_secondary_paint",
+      "INT_Plastic_Slush_blk_DIF",
+      "INT_moket2_third_paint",
+      "INT_speaker_diff",
+      "stitch_003_glos_int_third_paint",
+      "stitch_009_glos_int",
+      "dod_chargersrthellcat_15_symbols_diff_int_alpha_lit",
+      "black",
+      "INTEXT_Plastic",
+      "EXT_Rubber",
+      "Mirror",
+      "EXT_Glass",
+      "INTERNAL_glass",
+      "Navigation",
+      "tech-slide-5_lit",
+      "dod_chargersrthellcat_15_symbols_embossed_opac_int",
+      "stitch_00101_diff_int",
+      "srt_02_int",
+      "INT_Leather_Perforatedb",
+      "INT_Chrome_matte",
+      "INT_plastic_leather_blk",
+      "CHROME",
+      "dod_chargersrthellcat_15_doortags_diff_alpha",
+      "BLACK_BODY",
+      "EXT_Black_Glass",
+      "EXT_Chrome_hellcat",
+      "tailred",
+      "EXT_Plastic_env",
+      "EXT_Red",
+      "vehiclelights128",
+      "indi",
+      "light",
+      "Headlight_Reflector",
+      "srt_008",
+      "en_ridges_002b_nrml",
+      "INT_carbon_fiber",
+      "INT_Plastic_ridges_008b_nrml.001",
+      "INT_Plastic_ridges_008b_nrml",
+      "INT_Plastic_Env",
+      "INT_red1",
+      "INT_fabric_roof_nr",
+      "INT_belt_d",
+      "INT_alcnt",
+      "INT_leather_perforated_third_paint",
+      "INT_Plastic_NM",
+      "dod_chargersrthellcat_15_symbols_diff_int_alpha_nolit",
+      "key_hole_002_int",
+      "srt_001",
+      "INT_grill2",
+      "INT_Rubber",
+      "EXT_Chrome_exh",
+      "dod_chargersrthellcat_15_gauges_diff",
+      "dod_chargerfast7_15_tach_graphics",
+      "dod_chargersrthellcat_15_gauges_lite",
+      "tailred.003",
+      "CAR_PAINT2",
+      "MET_1",
+      "defrostlines_002_opac",
+      "Glass_int",
+      "Glass.001",
+      "licenseframeg2",
+      "EXT_Plastic.001",
+      "EXT_Chrome.001",
+      "material_88",
+      "EXT_Plastic_Env",
+      "INT_Chrome.001",
+      "Glass_int.001",
+      "INT_Plastic.001",
+      "black_solid",
+      "INT_Red",
+      "INT_Leather",
+      "Wheel_dinghyblack",
+      "dueleratnik.001"
+    ]
+  },
+  "t_bus": {
+    "wheels": {
+      "RL": {
+        "c": [
+          1.039,
+          0.492,
+          -2.608
+        ],
+        "r": 0.492
+      },
+      "FL": {
+        "c": [
+          1.153,
+          0.492,
+          2.772
+        ],
+        "r": 0.492
+      },
+      "FR": {
+        "c": [
+          -1.079,
+          0.492,
+          2.762
+        ],
+        "r": 0.492
+      },
+      "RR": {
+        "c": [
+          -0.916,
+          0.492,
+          -2.617
+        ],
+        "r": 0.492
+      }
+    },
+    "tris_in": 4080,
+    "tris_out": 4080,
+    "size": [
+      2.904,
+      10.9,
+      3.114
+    ],
+    "materials": [
+      "Nagoya"
+    ]
+  }
+}

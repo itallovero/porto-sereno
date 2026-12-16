@@ -1,0 +1,274 @@
+{
+  "when": "2026-12-16T21:07:00.601Z",
+  "url": "http://localhost:4180/porto-sereno/",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 (0x00002882) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "durationS": 216,
+  "pass": 21,
+  "fail": 0,
+  "results": [
+    {
+      "name": "Inicialização: carrega e mostra o menu principal",
+      "status": "PASS",
+      "ms": 18543,
+      "evidence": {
+        "loadMs": 18516,
+        "botoes": [
+          "Novo jogo",
+          "Configurações",
+          "Controles",
+          "Créditos"
+        ]
+      }
+    },
+    {
+      "name": "Novo jogo pelo menu (clique real) inicia a introdução",
+      "status": "PASS",
+      "ms": 12561,
+      "evidence": {
+        "mission": "m1",
+        "money": 250,
+        "sub": "Tio Bento (telefone): Rafa? É o Bento. Soube que você desembarcou. Seis anos, moleque..."
+      }
+    },
+    {
+      "name": "Assets: nenhum arquivo com erro de rede",
+      "status": "PASS",
+      "ms": 22,
+      "evidence": {
+        "recursosCarregados": 45
+      }
+    },
+    {
+      "name": "Movimento: andar (W), correr (Shift) e pular (Espaço)",
+      "status": "PASS",
+      "ms": 4850,
+      "evidence": {
+        "andou_m": 5.15,
+        "correu_m": 9.6,
+        "alturaPulo_m": 0.96
+      }
+    },
+    {
+      "name": "Câmera: segue o jogador, mouse gira a câmera, sem atravessar parede",
+      "status": "PASS",
+      "ms": 1865,
+      "evidence": {
+        "distCamera": 4.71,
+        "giroYaw": -1.63,
+        "encostadoParede": {
+          "clear": true,
+          "dist": 1.8723554247017846
+        }
+      }
+    },
+    {
+      "name": "Colisões: jogador não atravessa prédio",
+      "status": "PASS",
+      "ms": 2846,
+      "evidence": {
+        "zFinal": 224.43,
+        "fachada_z": 225
+      }
+    },
+    {
+      "name": "Veículo: entrar (F), dirigir (W/A/S) e sair (F)",
+      "status": "PASS",
+      "ms": 12390,
+      "evidence": {
+        "entrou": true,
+        "velocidade3s_kmh": 53,
+        "giro_rad": 0.22,
+        "aposFreio_kmh": -9,
+        "saiu": true
+      }
+    },
+    {
+      "name": "NPCs: pedestres vivos e caminhando",
+      "status": "PASS",
+      "ms": 3060,
+      "evidence": {
+        "pedestres": 32,
+        "emMovimento": 31
+      }
+    },
+    {
+      "name": "Trânsito: carros de IA circulando e respeitando semáforo",
+      "status": "PASS",
+      "ms": 4046,
+      "evidence": {
+        "carros": 24,
+        "andaram": 15,
+        "parados": 9
+      }
+    },
+    {
+      "name": "Combate: mirar, atirar, acertar e recarregar",
+      "status": "PASS",
+      "ms": 8571,
+      "evidence": {
+        "mirando": true,
+        "pente": "9→4→9",
+        "vidaAlvo": 32,
+        "alvoMorto": false
+      }
+    },
+    {
+      "name": "Polícia: estrelas, viaturas perseguem e o nível cai ao despistar",
+      "status": "PASS",
+      "ms": 65132,
+      "evidence": {
+        "lvl": 2,
+        "carros": 2,
+        "distMin": 7.4,
+        "stars": 2,
+        "nivelDepois": 0
+      }
+    },
+    {
+      "name": "Missão 1 completa (roteiro real, com teleporte de deslocamento)",
+      "status": "PASS",
+      "ms": 21942,
+      "evidence": {
+        "done": [
+          "m1"
+        ],
+        "ganho": 500
+      }
+    },
+    {
+      "name": "Interiores: entrar no apartamento (E), cama (menu), sair (E); lanchonete com atendente",
+      "status": "PASS",
+      "ms": 17587,
+      "evidence": {
+        "entrou": {
+          "dentro": "apartamento",
+          "y": -60
+        },
+        "menuCama": "shop",
+        "saiu": {
+          "dentro": false,
+          "y": 0.2
+        },
+        "lanchonete": {
+          "dentro": "lanchonete",
+          "atendente": 1
+        }
+      }
+    },
+    {
+      "name": "Minimapa: desenhado, com zona e ícones",
+      "status": "PASS",
+      "ms": 8,
+      "evidence": {
+        "pixels": 45244,
+        "zona": "Bairro Comercial"
+      }
+    },
+    {
+      "name": "Salvar e carregar (localStorage + continuar)",
+      "status": "PASS",
+      "ms": 6694,
+      "evidence": {
+        "money": 4321,
+        "done": [
+          "m1"
+        ],
+        "weapons": [
+          "pistol"
+        ]
+      }
+    },
+    {
+      "name": "Configurações: 5 presets aplicados sem erro (FPS medido em cada)",
+      "status": "PASS",
+      "ms": 20970,
+      "evidence": {
+        "low": {
+          "fps": 60.8,
+          "drawCalls": 136,
+          "tris": 1235857,
+          "erros": 0
+        },
+        "medium": {
+          "fps": 60.1,
+          "drawCalls": 392,
+          "tris": 6365020,
+          "erros": 0
+        },
+        "high": {
+          "fps": 59.9,
+          "drawCalls": 1076,
+          "tris": 13342361,
+          "erros": 0
+        },
+        "ultra": {
+          "fps": 60.1,
+          "drawCalls": 1402,
+          "tris": 17619615,
+          "erros": 0
+        },
+        "cinematic": {
+          "fps": 51.1,
+          "drawCalls": 2370,
+          "tris": 30741653,
+          "erros": 0
+        }
+      }
+    },
+    {
+      "name": "Pausa (Esc) e retomada",
+      "status": "PASS",
+      "ms": 1538,
+      "evidence": {
+        "pausado": "pause",
+        "tempoParado": true,
+        "retomou": "play"
+      }
+    },
+    {
+      "name": "Mapa (M) e inventário (Tab)",
+      "status": "PASS",
+      "ms": 1560,
+      "evidence": {
+        "mapa": "map",
+        "inventario": "inventory",
+        "itens": 2
+      }
+    },
+    {
+      "name": "Morte e reinício (respawn)",
+      "status": "PASS",
+      "ms": 10374,
+      "evidence": {
+        "morto": true,
+        "depois": {
+          "vida": 100,
+          "modo": "play"
+        }
+      }
+    },
+    {
+      "name": "Tela cheia (F11 / Fullscreen API)",
+      "status": "PASS",
+      "ms": 875,
+      "evidence": {
+        "telaCheia": true
+      }
+    },
+    {
+      "name": "Console sem erros críticos",
+      "status": "PASS",
+      "ms": 0,
+      "evidence": {
+        "erros": 0,
+        "avisos": [
+          "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+          "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.",
+          "THREE.WebGLProgram: Program Info Log: (68,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed",
+          "THREE.WebGLProgram: Program Info Log: (198,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(198,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(419,1): warning X4000: use of potentially uninitialized variable (f_ApplyFXAA)"
+        ]
+      }
+    }
+  ],
+  "failedRequests": []
+}

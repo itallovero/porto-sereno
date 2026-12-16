@@ -1,0 +1,365 @@
+{
+ "chars/npc01.glb": {
+  "kb": 172
+ },
+ "chars/npc02.glb": {
+  "kb": 131
+ },
+ "chars/npc03.glb": {
+  "kb": 160
+ },
+ "chars/npc04.glb": {
+  "kb": 192
+ },
+ "chars/npc05.glb": {
+  "kb": 158
+ },
+ "chars/npc06.glb": {
+  "kb": 146
+ },
+ "chars/npc07.glb": {
+  "kb": 184
+ },
+ "chars/npc08.glb": {
+  "kb": 257
+ },
+ "chars/npc09.glb": {
+  "kb": 304
+ },
+ "chars/npc10.glb": {
+  "kb": 326
+ },
+ "chars/npc11.glb": {
+  "kb": 337
+ },
+ "chars/npc12.glb": {
+  "kb": 411
+ },
+ "chars/npc13.glb": {
+  "kb": 335
+ },
+ "chars/npc14.glb": {
+  "kb": 375
+ },
+ "chars/npc15.glb": {
+  "kb": 248
+ },
+ "chars/npc16.glb": {
+  "kb": 240
+ },
+ "chars/npc17.glb": {
+  "kb": 316
+ },
+ "chars/npc18.glb": {
+  "kb": 297
+ },
+ "chars/npc19.glb": {
+  "kb": 317
+ },
+ "chars/npc20.glb": {
+  "kb": 331
+ },
+ "chars/ual_anims.glb": {
+  "kb": 2165
+ },
+ "vehicles/h_c63.glb": {
+  "kb": 1500
+ },
+ "vehicles/h_diablo.glb": {
+  "kb": 1277
+ },
+ "vehicles/h_ix.glb": {
+  "kb": 1176
+ },
+ "vehicles/h_raptor.glb": {
+  "kb": 2109
+ },
+ "vehicles/h_xbow.glb": {
+  "kb": 956
+ },
+ "vehicles/p_charger.glb": {
+  "kb": 3490
+ },
+ "vehicles/t_bus.glb": {
+  "kb": 106
+ },
+ "vehicles/t_compact.glb": {
+  "kb": 401
+ },
+ "vehicles/t_coupe.glb": {
+  "kb": 385
+ },
+ "vehicles/t_hatch.glb": {
+  "kb": 402
+ },
+ "vehicles/t_minivan.glb": {
+  "kb": 381
+ },
+ "vehicles/t_offroad.glb": {
+  "kb": 358
+ },
+ "vehicles/t_pickup.glb": {
+  "kb": 388
+ },
+ "vehicles/t_sedan.glb": {
+  "kb": 410
+ },
+ "vehicles/t_sport.glb": {
+  "kb": 410
+ },
+ "vehicles/t_suv.glb": {
+  "kb": 398
+ },
+ "vehicles/t_wagon.glb": {
+  "kb": 407
+ },
+ "world/megakit.glb": {
+  "kb": 4402
+ },
+ "world/megakit.modules": [
+  "Brick_90Angle_L",
+  "Brick_90Angle_R",
+  "Brick_BottomTrim",
+  "Brick_Column_RedBricks",
+  "Brick_Column_Small",
+  "Brick_Column_TrimBricks",
+  "Brick_CornerColumn_Bottom",
+  "Brick_CornerColumn_Cap",
+  "Brick_CornerColumn_CapShort",
+  "Brick_CornerColumn_Center",
+  "Brick_CornerColumn_Center_Half",
+  "Brick_CornerColumn_Top",
+  "Brick_Corner_Plain",
+  "Brick_HalfColumn_Bottom",
+  "Brick_HalfColumn_Center",
+  "Brick_HalfColumn_Top",
+  "Brick_HalfTrim",
+  "Brick_Inset",
+  "Brick_Inset_Window",
+  "Brick_Inset_Window_Curved",
+  "Brick_Inset_Window_Curved_Small",
+  "Brick_Ornament_Horizontal",
+  "Brick_Plain_1",
+  "Brick_Plain_3",
+  "Brick_Plain_3_noWear",
+  "Brick_Plain_4",
+  "Brick_RedWhite_DoubleWindow",
+  "Brick_TopTrim",
+  "Brick_TopTrim_90Angle_L",
+  "Brick_TopTrim_90Angle_R",
+  "Brick_TopTrim_Corner",
+  "Brick_Window_CurvedDouble",
+  "Brick_Window_Square_Single",
+  "Brick_Window_Trim",
+  "Brick_Window_Trim_Single",
+  "Building_Large_2",
+  "Building_Medium_2_001",
+  "Building_Small_1",
+  "Cornice_Brick_90Angle_L",
+  "Cornice_Brick_90Angle_R",
+  "Cornice_Brick_Center",
+  "Cornice_Brick_L",
+  "Cornice_Brick_R",
+  "Cornice_Metal_90Angle_L",
+  "Cornice_Metal_90Angle_R",
+  "Cornice_Metal_Center",
+  "Cornice_Metal_L",
+  "Cornice_Metal_R",
+  "Cornice_Trim_90Angle_L",
+  "Cornice_Trim_90Angle_R",
+  "Cornice_Trim_Center",
+  "Cornice_Trim_L",
+  "Cornice_Trim_R",
+  "DoorFrame_Metal_Single",
+  "DoorFrame_Trim",
+  "DoorFrame_Wooden",
+  "Door_1",
+  "Door_2",
+  "Door_3",
+  "Entrance_Concrete_2x1",
+  "Entrance_Concrete_2x2",
+  "Floor_2x2",
+  "Floor_4x4",
+  "Floor_Inset",
+  "Metal_Column_Bottom",
+  "Metal_Column_Center",
+  "Metal_Column_Small_Bottom",
+  "Metal_Column_Small_Center",
+  "Metal_Column_Small_Top",
+  "Metal_Column_Top",
+  "Metal_FirstFloor_Wall",
+  "Metal_FirstFloor_Wall_1",
+  "Metal_FirstFloor_Window",
+  "Metal_FullWindow",
+  "Metal_Plain_1",
+  "Metal_Plain_3",
+  "Metal_Window",
+  "Metal_Window_Half",
+  "Prop_ACUnit",
+  "Prop_Bollard",
+  "Prop_Drain",
+  "Prop_ManholeCover",
+  "Prop_Planter_Single",
+  "Roof_2x2",
+  "Roof_2x2_90Angle_Center",
+  "Roof_2x2_90Angle_L",
+  "Roof_2x2_90Angle_R",
+  "Roof_4x4",
+  "Roof_SlateCornice_Center",
+  "Roof_SlateCornice_Corner",
+  "Roof_SlateCornice_InnerCorner",
+  "Roof_SlateCornice_Window_1",
+  "Roof_Slate_Center",
+  "Roof_Slate_Corner",
+  "Roof_Slate_InnerCorner",
+  "Roof_Slate_Window_1",
+  "Sidewalk_Corner_Flat_3m",
+  "Sidewalk_Corner_Flat_3m_Stripe",
+  "Sidewalk_Corner_Round_3m",
+  "Sidewalk_Corner_Round_3m_Stripe",
+  "Sidewalk_NoCurb_3m",
+  "Sidewalk_Planter",
+  "Sidewalk_Straight_3m",
+  "Sidewalk_Straight_3m_Stripe",
+  "Stairs_Entrance_Concrete",
+  "Street_2Lane",
+  "Street_2Lane_noSidewalk",
+  "Street_4Lane",
+  "Street_4Lane_noSidewalk",
+  "Street_4WayIntersection",
+  "Street_Asphalt_6x6",
+  "Street_Asphalt_9x9",
+  "Street_Asphalt_Curve_2Lane",
+  "Street_Asphalt_Curve_4Lane_Short",
+  "Street_Curve_2Lane",
+  "Street_Curve_2Lane_Curb",
+  "Street_Curve_4LaneShort",
+  "Street_Curve_4Lane_Short_Curb",
+  "Street_TIntersection",
+  "Trim_90Angle_TopCover",
+  "Trim_Column_Bottom",
+  "Trim_Column_Center",
+  "Trim_Column_Top",
+  "Trim_Corner",
+  "Trim_FirstFloor_Wall",
+  "Trim_FirstFloor_Window_001",
+  "Trim_FirstFloor_Window_Columns",
+  "Trim_Plain_3",
+  "Trim_Wall_Guard",
+  "Trim_Window"
+ ],
+ "props/bus_stop.glb": {
+  "kb": 670
+ },
+ "props/yacht_a.glb": {
+  "kb": 1336
+ },
+ "props/yacht_b.glb": {
+  "kb": 1417
+ },
+ "props/zodiac.glb": {
+  "kb": 808
+ },
+ "props/jetski.glb": {
+  "kb": 175
+ },
+ "props/police_officer_static.glb": {
+  "kb": 150
+ },
+ "weapons/pistol.glb": {
+  "kb": 468
+ },
+ "weapons/rifle.glb": {
+  "kb": 581
+ },
+ "weapons/sniper.glb": {
+  "kb": 535
+ },
+ "weapons/stungun.glb": {
+  "kb": 234
+ },
+ "props/tree.glb": {
+  "kb": 684
+ },
+ "props/lamp.glb": {
+  "kb": 12
+ },
+ "props/lamp2.glb": {
+  "kb": 12
+ },
+ "props/signal_mast.glb": {
+  "kb": 12
+ },
+ "props/signal.glb": {
+  "kb": 12
+ },
+ "props/utility_box.glb": {
+  "kb": 11
+ },
+ "props/trash.glb": {
+  "kb": 11
+ },
+ "props/trash2.glb": {
+  "kb": 12
+ },
+ "props/newsbox.glb": {
+  "kb": 11
+ },
+ "props/bench.glb": {
+  "kb": 14
+ },
+ "props/palm.glb": {
+  "kb": 522
+ },
+ "props/palm_short.glb": {
+  "kb": 517
+ },
+ "chars/cop.glb": {
+  "kb": 194
+ },
+ "interiors/furnished-living-room.glb": {
+  "kb": 304
+ },
+ "interiors/hotel-room-interior.glb": {
+  "kb": 287
+ },
+ "interiors/modern-kitchen-interior.glb": {
+  "kb": 257
+ },
+ "interiors/gaming-room-setup.glb": {
+  "kb": 287
+ },
+ "interiors/tv-stand-cabinet.glb": {
+  "kb": 208
+ },
+ "interiors/cafe-bistro-table.glb": {
+  "kb": 225
+ },
+ "interiors/stackable-cafe-chair.glb": {
+  "kb": 271
+ },
+ "interiors/metal-bar-stool.glb": {
+  "kb": 221
+ },
+ "interiors/supermarket-shelf-unit.glb": {
+  "kb": 448
+ },
+ "interiors/coffee-cart.glb": {
+  "kb": 591
+ },
+ "interiors/pendant-ceiling-light.glb": {
+  "kb": 256
+ },
+ "interiors/reception-desk.glb": {
+  "kb": 240
+ },
+ "interiors/kitchen-cabinet.glb": {
+  "kb": 201
+ },
+ "interiors/modern-floor-lamp.glb": {
+  "kb": 246
+ },
+ "interiors/wooden-coat-rack-stand.glb": {
+  "kb": 280
+ }
+}
